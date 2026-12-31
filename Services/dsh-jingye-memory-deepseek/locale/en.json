@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Xiaoqi memory (DeepSeek native)",
+    "description": "Native DSH adapter and relay for AgentMemory: the jingye_memory tool calls . directly, persona is injected from AgentMemory, project memories are recalled when a session starts, and a Xiaoqi memory panel shows memories, persona, user profile, project files and reports.",
+    "detail": "docs/DETAIL.md"
+  }
+}

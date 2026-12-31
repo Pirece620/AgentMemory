@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "agent_memory": {
+      "command": "python",
+      "args": [
+        "-B",
+        "-X",
+        "utf8",
+        "./Services/memory.py",
+        "mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+name: agentmemory
+label: AgentMemory
+kind: standalone
+version: "1.0.0"
+requires_hermes: ">=0.23.6"
+description: "把 AgentMemory 人格库（Optional/activity.db）的性格模板与职责分两段注入 Hermes 系统提示词；记忆检索与写入仍走 MCP agent_memory 与 pre_llm_call 钩子。"
+author: 小七

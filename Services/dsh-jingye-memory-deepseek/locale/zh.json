@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "小七记忆（DeepSeek 原生）",
+    "description": "小七记忆的 DSH 原生适配与中转：原生工具 jingye_memory 直连 .；人格从 AgentMemory 注入、会话开始自动召回项目记忆；侧栏「小七记忆」面板可看记忆库、人格、用户档案、项目档案与日报周报。",
+    "detail": "docs/DETAIL.md"
+  }
+}

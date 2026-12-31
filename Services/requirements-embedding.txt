@@ -1,0 +1,7 @@
+# AgentMemory v3 local semantic retrieval (Python 3.13 tested).
+# Already installed: onnxruntime==1.27.0, numpy==2.5.1, tokenizers==0.22.1, jieba==0.42.1
+# MCP itself additionally needs mcp==2.3.0 (already installed; see Agent接入指南.md).
+onnxruntime==1.27.0
+numpy==2.5.1
+tokenizers==0.22.1
+jieba==0.42.1

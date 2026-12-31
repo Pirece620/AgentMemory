@@ -1,0 +1,38 @@
+{
+  "name": "dsh-jingye-memory-deepseek",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "小七记忆 · DeepSeek 原生适配：原生工具 jingye_memory 直连本地 AgentMemory controller，不再经 MCP",
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    ".": "./index.js",
+    "./client": "./client.js"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "index.js",
+    "client.js"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "main": "index.js"
+}
