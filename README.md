@@ -36,6 +36,14 @@ AgentMemory 是一套完全跑在本机的共享记忆与人格养成工程：�
 
 ---
 
+## 流程图
+
+![共享记忆与人格养成流程图](共享记忆与人格养成流程图.png)
+
+> 由 [共享记忆与人格养成流程图.canvas](共享记忆与人格养成流程图.canvas) 渲染；可在 Obsidian 中打开 `.canvas` 编辑节点与连线。
+
+---
+
 ## 目录结构
 
 ```text
@@ -137,7 +145,7 @@ MCP 侧验收：工具列表应**仅有 `controller`**；以只读 `event=start`
 | [AgentMemory-V2.5使用指南.md](AgentMemory-V2.5使用指南.md) | V2.5 当前协作规则、分层与半衰期、原件归档与换机 |
 | [Agent接入指南.md](Agent接入指南.md) | 五款 Agent 的接入步骤、controller 协议、治理/成长/分工事件 |
 | [使用说明.md](使用说明.md) | 完整功能说明：目录分工、v3/v4 检索、图谱、整理、人格库、面板 |
-| [共享记忆与人格养成流程图.canvas](共享记忆与人格养成流程图.canvas) | 流程与架构图 |
+| [共享记忆与人格养成流程图.png](共享记忆与人格养成流程图.png) / [.canvas](共享记忆与人格养成流程图.canvas) | 流程与架构图（图片预览 + 可编辑源文件） |
 | [Models/README.md](Models/README.md) | 本地模型来源、校验值与许可 |
 | [Shared/README.md](Shared/README.md) | 共享记忆库约定与交接文件格式 |
 | [Services/Codex/README.md](Services/Codex/README.md) | Codex Windows 安装器与验收 |
